@@ -1,0 +1,26 @@
+# Runtime & session data
+debug/
+history.jsonl
+session-env/
+shell-snapshots/
+file-history/
+telemetry/
+statsig/
+stats-cache.json
+usage-data/
+cache/
+ide/
+downloads/
+backups/
+
+# Project-specific data (per-project memory, todos, plans)
+projects/
+todos/
+plans/
+
+# macOS
+.DS_Store
+
+# Claude Code internal
+plugins/
+bin/
